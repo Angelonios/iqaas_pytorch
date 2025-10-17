@@ -1,0 +1,6 @@
+__pycache__
+.vscode/
+docker-compose.yaml
+.env
+measure_endpoint_tests/test_data.py
+notes

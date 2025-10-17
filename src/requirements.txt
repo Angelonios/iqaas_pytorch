@@ -1,0 +1,5 @@
+fastapi[standard]==0.118.0
+pydantic==2.11.10
+uvicorn
+opencv-python
+pyiqa
